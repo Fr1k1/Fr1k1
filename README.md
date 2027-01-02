@@ -12,9 +12,19 @@
 
 <h3 align="left">Technologies:</h3>
 
+<h4 align="left">Main languages and frameworks:</h4>
+
   <p>
      <a href="https://skillicons.dev">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=java,quarkus,spring,docker,kubernetes,azure,terraform,ansible,next,react,angular,express&theme=dark")>
+  <img src="https://skillicons.dev/icons?i=java,spring,go,next,react,express&theme=dark")>
+        </a>
+    </p>
+
+<h4 align="left">Main Cloud & DevOps technologies:</h4>
+
+  <p>
+     <a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,gcp,terraform,jenkins&theme=dark")>
         </a>
     </p>
 
