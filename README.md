@@ -10,6 +10,13 @@
 <a href="https://linkedin.com/in/martin-friščić-6164ab202" target="blank"> <img src="https://skillicons.dev/icons?i=linkedin&theme=dark&perline=10")></a>
 </p>
 
+<h3 align="left">Recent live projects</h3>
+<ul>
+  <li><a href="https://putujemstravem.com/"> TravEM </a></li>
+  <li><a href="https://www.vjenchanje.com/"> Vjenchanje </a></li>
+  <li>Smart Garden (<a href="https://play.google.com/store/apps/details?id=com.smartgarden.smart_garden"> Google Play </a> and <a href="https://apps.apple.com/us/app/smart-garden-grow-learn/id6752527277"> App Store  </a>)  </li>
+</ul>
+
 <h3 align="left">Technologies:</h3>
 
 <h4 align="left">Main languages and frameworks:</h4>
